@@ -1,0 +1,8 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><title>Finishing sign-in…</title>
+<style>body{font-family:-apple-system,Helvetica,Arial,sans-serif;background:#111;color:#eee;display:grid;place-items:center;height:100vh;margin:0}</style></head>
+<body><p id="m">Finishing sign-in… taking you back to your dashboard.</p>
+<script>
+// Sends TikTok's one-time sign-in answer straight to the dashboard on this computer. Nothing is stored or sent anywhere else.
+location.replace('http://127.0.0.1:4848/auth/tiktok/callback' + location.search);
+</script>
+<noscript>Turn on JavaScript, then try again.</noscript></body></html>
